@@ -8,6 +8,7 @@ My gene: MDM2
 My cancer type: LIHC
 
 How to run the notebooks:
+
 To run notebook 1 and 2:
 1. Open the notebooks in Google collab
 2. Run the each cell from beginning to end in order using the run all tab at the top of page.
